@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived data, please cite it as below."
+title: "Forest fragmentation and ebolavirus spillover in the Congo River Basin: processing and modelling pipeline"
+abstract: >-
+  Reproducible pipeline for a GeoAI and spatial point-process analysis relating forest
+  configuration to ebolavirus spillover intensity across the Congo River Basin, 2001 to 2026.
+  Implements a mass-conserving areal event likelihood, a two-stage hexagon-to-unit change of
+  support, a penalised Poisson point-process estimator with profile-likelihood intervals, and
+  randomisation inference stratified by country and year.
+type: software
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/joshuaokeke/congo-ebola-fragmentation"
+keywords:
+  - GeoAI
+  - spatial point process
+  - forest fragmentation
+  - zoonotic spillover
+  - Congo Basin
+  - Google Earth Engine
+authors:
+  - family-names: Okeke
+    given-names: "Onyedikachi J."
+    affiliation: "Department of Geography and Environmental Studies, Texas State University, San Marcos, TX, USA"
+    email: ojokeke@txstate.edu
+    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+  - family-names: Wesley
+    given-names: Kimeli
+    affiliation: "Department of Geography and Environmental Studies, Texas State University, San Marcos, TX, USA"
+    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+preferred-citation:
+  type: article
+  title: "A GeoAI and spatial point-process framework for linking forest fragmentation dynamics to ebolavirus spillover risk in the Congo River Basin, 2001 to 2026"
+  authors:
+    - family-names: Okeke
+      given-names: "Onyedikachi J."
+    - family-names: Wesley
+      given-names: Kimeli
+  journal: "Annals of GIS"
+  year: 2026
+  notes: "Under review. Update with volume, pages and DOI on acceptance."

@@ -1,0 +1,32 @@
+name: geoai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  # Geospatial
+  - geopandas>=1.0
+  - rasterio>=1.3
+  - shapely>=2.0
+  - pyproj>=3.6
+  - fiona>=1.9
+  - rtree
+  - exactextract
+  - pyarrow>=14
+  # Scientific
+  - numpy>=1.26
+  - pandas>=2.0
+  - scipy>=1.11
+  - scikit-learn>=1.3
+  - matplotlib>=3.8
+  # Earth observation access
+  - earthengine-api
+  - geemap
+  - cdsapi
+  - netCDF4
+  - xarray
+  # Utilities
+  - requests
+  - tqdm
+  - openpyxl
+  - jupyterlab
+  - ipykernel
