@@ -91,7 +91,7 @@ both integer and non-integer responses.
 
 ## Manuscript
 
-The manuscript is under double-anonymous review at *Annals of GIS*. The LaTeX source and PDF are
+The manuscript was submitted to *Modeling Earth Systems and Environment* in December 2026. The LaTeX source and PDF are
 deliberately **not** included here, because posting them publicly would compromise anonymity during
 review. Add them after a decision.
 

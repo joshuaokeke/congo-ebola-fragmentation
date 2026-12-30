@@ -35,8 +35,18 @@ preferred-citation:
   authors:
     - family-names: Okeke
       given-names: "Onyedikachi J."
+    - family-names: Guemdjo
+      given-names: "Lionel"
+    - family-names: Okeke
+      given-names: "Ugo H."
     - family-names: Wesley
       given-names: Kimeli
-  journal: "Annals of GIS"
+    - family-names: Kubuafor
+      given-names: "Emmanuel"
+    - family-names: Odumosu
+      given-names: "Daniel A."
+    - family-names: Obenade
+      given-names: "Moses"
+  journal: "Modeling Earth Systems and Environment"
   year: 2026
   notes: "Under review. Update with volume, pages and DOI on acceptance."
