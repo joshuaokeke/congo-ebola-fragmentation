@@ -77,7 +77,7 @@ numerical order. Parts 1 to 5 build the hexagon cube, Part 6 attaches the respon
 constructs the analysis units, Part 8 fits the model, Parts 9 to 15 are diagnostics and
 sensitivity, Part 16 draws every figure, and Part 17 compiles the post-2014 outbreak extension.
 
-Google Earth Engine access requires an authenticated account. The Python download notebook reads
+Google Earth Engine (GEE) access requires an authenticated account. The Python download notebook reads
 credentials from environment variables and from `~/.netrc` and `~/.cdsapirc`; no credentials are
 stored in this repository.
 
